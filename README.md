@@ -85,6 +85,20 @@ MidiGeneration/
 
 #### Установка (Windows, Python 3.11)
 
+##### 0. Проверка и установка Python 3.11 (если ещё не установлен)
+Проверьте, установлен ли Python 3.11:
+py -3.11 --version
+Если команда выводит No suitable Python runtime found (или py не найден), установите Python 3.11 одним из двух способов:
+
+* Вариант А — одной командой через PowerShell (Windows 10/11):
+  ```powershell
+  winget install Python.Python.3.11
+  ```
+  *После установки обязательно закройте и заново откройте терминал (или VS Code).*
+
+* Вариант Б — через официальный установщик:
+  Скачайте Windows installer (64-bit) с официальной страницы релизов [Python 3.11.9](https://www.python.org/downloads/release/python-3119/), запустите установщик, убедитесь, что отмечена галочка py launcher (и при отсутствии других версий — Add python.exe to PATH), и нажмите Install Now.
+
 ```powershell
 git clone [https://github.com/dim49665-cmyk/MidiGeneration.git](https://github.com/dim49665-cmyk/MidiGeneration.git)
 cd MidiGeneration

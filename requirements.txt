@@ -1,7 +1,3 @@
-# PyTorch с CUDA ставится ОТДЕЛЬНО (см. README), до этого файла:
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
-# Иначе pip поставит CPU-сборку.
-
 numpy>=1.26
 pandas>=2.1
 Pillow>=10.0
